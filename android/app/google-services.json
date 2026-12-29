@@ -1,0 +1,30 @@
+{
+  "project_info": {
+    "project_number": "757714804959",
+    "firebase_url": "https://dsa-carpool-pay-default-rtdb.asia-southeast1.firebasedatabase.app",
+    "project_id": "dsa-carpool-pay",
+    "storage_bucket": "dsa-carpool-pay.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:757714804959:android:d3165f90eb5cd44ca9096a",
+        "android_client_info": {
+          "package_name": "com.example.carpool"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBa6FAmrGo7SaNW6L_eOce9vrj1HN6T2W4"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
